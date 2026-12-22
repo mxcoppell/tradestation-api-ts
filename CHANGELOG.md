@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.5] - 2026-12-21
+
+### Security
+
+- Fixed all open Dependabot alerts and `npm audit` findings by updating transitive development dependencies (no runtime dependency changes):
+  - **cross-spawn**: 7.0.6 to 7.1.2 (Critical): CVE-2026-137197, CVE-2026-137198, CVE-2026-137199
+  - **minimatch**: 9.0.9 to 11.0.13, via @typescript-eslint 8.52.0 to 8.76.0 (Moderate): CVE-2026-140006, CVE-2026-118764
+  - **semver**: 6.3.1 to 6.3.2 and 7.x to 7.8.6 (Moderate): CVE-2026-137201
+  - **ajv**: 6.12.6 to 6.15.0 (Moderate): CVE-2025-69873
+  - **diff**: 4.0.2 to 4.0.4 (Low): CVE-2026-24001
+
 ## [1.3.4] - 2026-10-29
 
 ### Security
