@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.7] - 2026-12-30
+
+### Security
+
+- Updated transitive development dependency **minimatch** 11.0.13 to 11.0.31 (Moderate): CVE-2026-162207. No runtime dependency changes.
+
 ## [1.3.6] - 2026-12-29
 
 ### Security
